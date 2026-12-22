@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Juan Manuel Castro, Full Stack Developer. Software Development and Management Engineer">
+<img src="./assets/hero.svg" width="100%" alt="Juan Manuel Castro Rosas, Full Stack Developer. Software Development and Management Engineer">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E4002B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Software+Engineer;React+%2B+TypeScript+%2B+Node.js;CR7+mentality%3A+never+stop+improving" alt="Full Stack Developer, Software Engineer. CR7 mentality: never stop improving">
 
