@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Juan Manuel Castro, Full Stack Developer. Software Development and Management Engineer">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E4002B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Software+Engineer;React+%2B+Node.js+%2B+PostgreSQL;CR7+mentality%3A+never+stop+improving" alt="Full Stack Developer, Software Engineer. CR7 mentality: never stop improving">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E4002B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Software+Engineer;React+%2B+TypeScript+%2B+Node.js;CR7+mentality%3A+never+stop+improving" alt="Full Stack Developer, Software Engineer. CR7 mentality: never stop improving">
 
 ![Visitas al perfil](https://komarev.com/ghpvc/?username=CASTROMJRM&color=046a38&style=flat-square&label=Visitas+al+perfil)
 
@@ -56,13 +56,13 @@ Plataforma web para un gimnasio de Huejutla, Hidalgo: membresías, tienda en lí
 
 <img src="./assets/h-lineup.svg" width="100%" alt="Alineación titular">
 
-<img src="./assets/lineup.svg" width="100%" alt="Mis tecnologías como alineación: Git, PostgreSQL, MongoDB, Python, Flask, Node.js, Express, TypeScript, React, JavaScript y Vite">
+<img src="./assets/lineup.svg" width="100%" alt="Mis tecnologías más usadas como alineación: HTML, CSS, MongoDB, PHP, Bootstrap, Node.js, Express, TypeScript, React, JavaScript y Vite">
 
 <div align="center">
 
 **En la banca**
 
-<img src="https://skillicons.dev/icons?i=html,css,sklearn,php,wordpress,github,vercel" alt="HTML, CSS, scikit-learn, PHP, WordPress, GitHub y Vercel">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,python,flask,tailwind,wordpress,git,github,vercel" alt="MySQL, PostgreSQL, Python, Flask, Tailwind CSS, WordPress, Git, GitHub y Vercel">
 
 </div>
 
