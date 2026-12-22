@@ -1,42 +1,38 @@
 <div align="center">
-<h1 align="center"><b>Hola Soy Castro </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1><br>
+
+# Juan Manuel Castro
+
+**Estudiante de Ingeniería en Software · Desarrollo web**
+
+![Visitas al perfil](https://komarev.com/ghpvc/?username=CASTROMJRM&color=00f7ff&style=flat-square&label=Visitas+al+perfil)
+
 </div>
 
-
-
-<img align="left" height="150" src="https://i.pinimg.com/originals/c4/d2/5d/c4d25d156675933ab63679f4952fd222.gif"/>
-
-  <!-- Description -->
-```diff
-🛠️ +Años intentando programar.
-+  ✔️ A veces mi código funciona.
-#  👨‍💻 Programador por accidente.
--  🚀 Rompiendo cosas que ayer sí funcionaban.
-!  ✨ Si compila, no lo toques.
-@@ 💻 Debuggeando problemas que yo mismo creé. @@
-```
-
-
-<br>
-
-
-
-
-## 🐍 La serpiente que se come mis commits
+## Proyecto destacado
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-</picture>
+<a href="URL_DE_TU_PAGINA">
+  <img src="./assets/titanium.png" width="750" alt="Página de inicio de Titanium Sport Gym">
+</a>
+
+### Titanium Sport Gym
+
+Sitio web del gimnasio Titanium Sport Gym, con diseño minimalista en rojo, blanco y negro.
+
+[![Ver sitio](https://img.shields.io/badge/Ver_sitio-D32F2F?style=for-the-badge)](URL_DE_TU_PAGINA)
+[![Ver código](https://img.shields.io/badge/Ver_código-181717?style=for-the-badge&logo=github&logoColor=white)](URL_DEL_REPO)
 
 </div>
 
+## Tecnologías
 
-<div align="center">
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-![Profile Views](https://komarev.com/ghpvc/?username=CASTROMJRM&color=00f7ff&style=flat-square&label=Visitas+al+perfil)
+## Contacto
 
-</div>
+[![Correo](https://img.shields.io/badge/Correo-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:TU_CORREO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/TU_USUARIO)
