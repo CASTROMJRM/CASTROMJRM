@@ -29,7 +29,6 @@ Full stack platform for a gym in Huejutla, Mexico: memberships, online store and
 - **Backend:** Node.js, Express and PostgreSQL, with JWT authentication
 - **Payments:** Mercado Pago Checkout Pro
 - **Machine learning:** Python API built with Flask and scikit-learn
-- **Team:** built with [@zxRogelio](https://github.com/zxRogelio)
  
 ## 🛠️ Tech stack
  
