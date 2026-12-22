@@ -12,7 +12,7 @@
  
 <div align="center">
  
-<a href="https://prueba-psi-kohl.vercel.app">
+<a href="https://titaniumsportgym.vercel.app/">
   <img src="./assets/titanium.jpg" width="85%" alt="Titanium Sport Gym home page">
 </a>
  
